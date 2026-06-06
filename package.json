@@ -1,0 +1,27 @@
+{
+  "name": "agent-runtime-lab",
+  "version": "0.1.0",
+  "description": "Public-safe local-first patterns for agent capability audits, handoffs, and runtime readiness checks.",
+  "type": "module",
+  "bin": {
+    "agent-audit": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js examples/capabilities.json",
+    "test": "node --test",
+    "check": "node src/cli.js examples/capabilities.json --format markdown"
+  },
+  "keywords": [
+    "ai-agents",
+    "agent-infrastructure",
+    "local-first",
+    "operations",
+    "automation",
+    "runtime-audit"
+  ],
+  "author": "DrCrypto911",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

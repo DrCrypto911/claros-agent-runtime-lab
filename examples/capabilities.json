@@ -1,0 +1,32 @@
+{
+  "project": "Agent Runtime Readiness Example",
+  "capabilities": [
+    {
+      "name": "Persistent notes",
+      "owner": "agent-a",
+      "checks": [
+        { "name": "note files exist", "status": "pass" },
+        { "name": "session retrieval works", "status": "pass" }
+      ],
+      "next": "keep durable facts compact"
+    },
+    {
+      "name": "Public web/browser access",
+      "owner": "agent-b",
+      "checks": [
+        { "name": "browser renders pages", "status": "pass" },
+        { "name": "API search key configured", "status": "fail" }
+      ],
+      "next": "add search provider or keep browser fallback explicit"
+    },
+    {
+      "name": "External feed intake",
+      "owner": "agent-c",
+      "checks": [
+        { "name": "script self-test", "status": "pass" },
+        { "name": "live API credits", "status": "blocked" }
+      ],
+      "next": "restore API billing before wiring cron"
+    }
+  ]
+}
